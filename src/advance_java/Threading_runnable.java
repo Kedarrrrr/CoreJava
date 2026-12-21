@@ -1,6 +1,6 @@
 package advance_java;
 
-class A implements Runnable{
+class P implements Runnable{
 
 	public void run() {
 		for(int i=1; i<=100; i++) {
@@ -15,7 +15,7 @@ class A implements Runnable{
 	}
 }
 
-class B implements Runnable{
+class Q implements Runnable{
 	
 	public void run() {
 		for(int i=1; i<=100; i++) {
@@ -33,8 +33,8 @@ class B implements Runnable{
 public class Threading_runnable {
 
 	public static void main(String [] arg) {
-		Runnable obj1 = new A();
-		Runnable obj2 = new B();
+		Runnable obj1 = new P();
+		Runnable obj2 = new Q();
 		
 		Thread t1 = new Thread(obj1);
 		Thread t2 = new Thread(obj2);
