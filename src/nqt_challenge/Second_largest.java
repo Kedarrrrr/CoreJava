@@ -4,19 +4,21 @@ public class Second_largest {
 	
 	public static void main(String[]args) {
 		
-		int sl = Integer.MIN_VALUE;
-		int l = Integer.MIN_VALUE;
+		int s = 0;
+		int l = 0;
 		
-		int [] arr = {9, 8, 2, 101, 100};
+		int [] arr = {121, 45, 1, 67, 13, -120};
 		
 		for(int i=0; i<arr.length; i++) {
 			if(arr[i]>l) {
-				sl=l;
+				s=l;
 				l=arr[i];
-			}else if(arr[i]>sl&&arr[i]!=l) {
-				sl=arr[i];
+			}else if(arr[i]>s && arr[i]<l) {
+				s=arr[i];
 			}
 		}
-		System.out.println("Second Largest: " + sl);
+		System.out.println("First Largest: "+ l);
+		System.out.println("second Largest: "+ s);
+
 	}
 }
